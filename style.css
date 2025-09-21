@@ -1,0 +1,129 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: #ffdcdc;
+}
+.titlebar{
+    margin: 0px;
+    position: fixed;
+    top: 0px;
+    height: 60px;
+    background-color: rgb(79, 06, 04);
+    width: 100%;
+    display: flex;
+    box-shadow: 0 0 3px black;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    word-spacing: 4cm;
+}
+.titlebar{
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+}
+.titlebar a{
+    text-decoration: none;
+    color: rgb(148, 154, 213);
+    word-spacing: 7cm;
+}
+
+.navbar{
+    margin: 0;
+    width: 100px;
+    position: fixed;
+    background-color: rgb(70, 03, 14);
+    color: black;
+    height: 100vh;
+    box-shadow: 0 0 3px black;
+    display: flex;
+    padding: 0;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    list-style-type: none;
+    top: 0;
+}
+.titlebar{
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    
+}
+.navbar li a{
+    display: block;
+    padding: 10px 0px 10px 10px;
+    text-decoration: none;
+    color: rgb(148, 154, 213);
+}
+main{
+    margin-top: 60px;
+    margin-left: 100px;
+    padding: 10px;
+}
+.card{
+    padding: 20px;
+    margin: 10px 20px;
+    border-radius: 20px;
+    background-color: rgb(72, 18, 27);
+    box-shadow: 0 0 3px black;
+    list-style-type: none;
+}
+.profile{
+    display: flex;
+}
+.profile-avatar{
+    width: 30%;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    background-color: rgb(97, 117, 177);
+}
+.profile-avatar img{
+    border: 50%;
+    width: 150px;
+    aspect-ratio: 1/1;
+}
+.profile-avatar ul il{
+    font-size: 1.2em;
+    padding: 10px 0;
+    font-weight: bold;
+}
+.profile-avatar ul{
+    margin: 0;
+    padding: 5px;
+    list-style-type: none;
+}
+.profile-insihgt{
+    width: 70%;
+    background-color: rgb(97, 117, 177);
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    text-decoration: none;
+}
+.profile-insihgt ul{
+    list-style-type: none;
+}
+.div-pictures picture{
+    aspect-ratio: 2/3;
+    width: 150px;
+}
+.gallery img{
+    border-radius: 10%;
+}
+.imgbar-2{
+    color: rgb(55, 86, 135);
+    background-color: blanchedalmond;
+    border-width: 260px;
+    margin: 10%;
+    bottom: 40%;
+    padding: 3px;
+}
+.p-2{
+    display: inline-block;
+    color: rgb(86, 21, 21);
+}
+.p-red{
+    color: rgb(86, 21, 21);
+}
